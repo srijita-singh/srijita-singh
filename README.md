@@ -35,12 +35,12 @@ I’m a first-year Electronics and Communication Engineering student in Kalyani,
 
 I plan to collect small, reproducible studies here as I complete them. The first directions are Python exercises, circuit measurements and engineering mathematics. Embedded systems and data analysis are longer-term interests.
 
-[GitHub profile and contribution activity](https://github.com/suru07) · [Public repository index](https://github.com/suru07?tab=repositories)
+[GitHub profile and contribution activity](https://github.com/srijita-singh) · [Public repository index](https://github.com/srijita-singh?tab=repositories)
 
 *Curiosity is where engineering begins.*
 
-**EST. 2026 · SURU07**
+**EST. 2026 · Srijita Singh**
 
-[Portfolio](https://suru07.github.io) · [Python practice workbook](https://github.com/suru07/python-fundamentals)
+[Portfolio](https://srijita-singh.github.io) · [Python practice workbook](https://github.com/srijita-singh/python-fundamentals)
 
 <sub>Profile design, graphics and editorial preparation assisted by AI.</sub>
